@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Button.</title>
+    <style>
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+            background: linear-gradient(135deg, #111827 0%, #0f172a 100%);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 20px;
+            margin: 0 0 18px 0;
+            font-weight: 600;
+            letter-spacing: .4px;
+            opacity: 0.9;
+        }
+
+        button {
+            border: none;
+            padding: 22px 36px;
+            font-size: 18px;
+            border-radius: 12px;
+            background: linear-gradient(180deg, #e2e8f0 0%, #cbd5e1 100%);
+            color: #0b1220;
+            box-shadow: 0 8px 20px rgba(2, 6, 23, 0.6), inset 0 -2px 0 rgba(0, 0, 0, 0.06);
+            cursor: pointer;
+            user-select: none;
+        }
+
+        button:active {
+            transform: translateY(1px);
+            box-shadow: 0 6px 16px rgba(2, 6, 23, 0.5), inset 0 2px 6px rgba(255, 255, 255, 0.06);
+        }
+
+        p {
+            margin-top: 12px;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.7);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container" role="main">
+        <h1>This is a button.</h1>
+        <button id="btn">Click me</button>
+        <p>It does nothing else.</p>
+    </div>
+
+    <script>
+        const btn = document.getElementById('btn');
+        let count = 0;
+
+        btn.addEventListener('click', () => {
+            count++;
+            btn.textContent = `Click me. (x${count})`;
+        });
+    </script>
+</body>
+
+</html>
